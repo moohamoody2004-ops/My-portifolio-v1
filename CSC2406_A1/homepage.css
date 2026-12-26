@@ -36,3 +36,5 @@
   .portfolio-home .home-portrait { grid-row: 1; width: 140px; height: 170px; }
   .portfolio-home .home-grid { grid-template-columns: 1fr; }
 }
+
+.portfolio-home .footer {color:white;text-align:center;} .portfolio-home .social-icons {margin-top:10px;} .portfolio-home .home-card {border-radius:14px;}

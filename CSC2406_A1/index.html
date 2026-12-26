@@ -1,96 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohamed Gadelhak Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Gadelhak | Computer Systems Engineer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="homepage.css">
 </head>
-<body>
-
-<header>
-
-<div class="hero">
-    
-    <div class="hero-text">
-        <h1>Mohamed Gadelhak</h1>
-        <h2>Computer Systems Engineering</h2>
-    </div>
-
-    <div class="hero-images">
-        <img src="My profile photo.jpg" class="profile" alt="Profile Photo">
-        <img src="logo.png" class="logo" alt="Logo">
-    </div>
-
-</div>
-
-</section>
-</header>
-
-<nav>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="testimonials.html">Testimonials</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
+<body class="portfolio-home">
+<nav class="home-nav" aria-label="Main navigation">
+  <a class="brand" href="index.html">MG<span>.</span></a>
+  <div class="nav-links">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="Testimonials.html">Testimonials</a>
+    <a href="contact.html">Contact</a>
+  </div>
 </nav>
-
-<main>
-
-<section class="hero">
-
-    <div class="hero-text">
-        <h2>MEET MG</h2>
-        <p>A passionate engineer building intelligent systems and solving real-world problems.</p>
+<main class="home-main">
+  <section class="home-hero">
+    <div>
+      <p class="eyebrow">COMPUTER SYSTEMS ENGINEERING</p>
+      <h1>Mohamed Gadelhak</h1>
+      <p class="hero-summary">Engineering intelligent systems through robotics, embedded technology and software.</p>
+      <div class="home-actions">
+        <a class="home-btn primary" href="projects.html">Explore projects</a>
+        <a class="home-btn" href="contact.html">Get in touch</a>
+      </div>
     </div>
-
-    <div class="hero-image">
-        <img src="Stand photo.jpg" alt="Mohamed profile photo" class="oval-img">
+    <img class="home-portrait" src="Stand photo.jpg" alt="Mohamed Gadelhak">
+  </section>
+  <section class="home-panel">
+    <h2>About me</h2>
+    <p>I am a graduate Computer Systems Engineer with an interest in robotics, intelligent systems and practical problem-solving. My experience spans engineering design, software development and IT systems support.</p>
+    <a class="home-link" href="about.html">More about me →</a>
+  </section>
+  <section class="home-panel">
+    <h2>Featured projects</h2>
+    <div class="home-grid">
+      <article class="home-card"><img src="Lego_robot_arm_project.png" alt="Robotic chess arm"><h3>Robotic chessboard arm</h3><p>Robotics · Embedded control</p></article>
+      <article class="home-card"><img src="Chatbot_ai.png" alt="AI chatbot project"><h3>AI healthcare chatbot</h3><p>Artificial intelligence · Python</p></article>
+      <article class="home-card"><img src="Robo_socer_match_project.png" alt="Robot soccer project"><h3>Robot soccer</h3><p>Simulation · Robotics</p></article>
     </div>
-
-</section>
-
-<section>
-    <h2>Introduction</h2>
-    <p>
-        Welcome to my digital portfolio, where I show my projects and interests in the computing and systems field.
-        I am a final-year Computer Systems Engineering student with a strong interest in technology and problem-solving.
-        My journey into computing started with curiosity about how systems work and evolved into a passion for developing
-        intelligent solutions. I have worked on robotics, AI chatbots, and embedded systems, which strengthened my
-        analytical thinking and programming skills.
-    </p>
-</section>
-
-<section>
-    <h2>Skills</h2>
-    <ul class="skills">
-        <li>Consulting</li>
-        <li>Teamwork</li>
-        <li>Project mangement</li>
-        <li>Python</li>
-        <li>Javascript</li>
-        <li>C/Cpp Programming</li>
-        <li>MATLAB</li>
-        <li>WireShark</li>
-        <li>Jupyter Notebook</li>
-        <li>Google colab</li>
-        <li>Unity Editor</li>
-        <li>Autocad</li>
-        <li>Cirrcuit Lab</li>
-        <li>Telecomunications and networking</li>
-        <li>Pico 6 software</li>
-        <li>Data analytics</li>
-        <li>Game development for AR applications</li>
-        <li>Cirrcuit analysis and fault finding</li>
-        <li>Machine Learning & computer vision</li>
-        <li>Control & Embedded systems Systems</li>
-    </ul>
-</section>
-
+    <a class="home-link" href="projects.html">View all projects →</a>
+  </section>
+  <section class="home-panel">
+    <h2>Technical skills</h2>
+    <div class="home-grid">
+      <article class="home-card"><h3>Software</h3><p>Python, C/C++, MATLAB, JavaScript, Unity</p></article>
+      <article class="home-card"><h3>Embedded &amp; control</h3><p>Microcontrollers, circuit analysis, control systems, fault finding</p></article>
+      <article class="home-card"><h3>Systems &amp; data</h3><p>Networking, telecommunications, data analytics, machine learning</p></article>
+    </div>
+  </section>
 </main>
-
 <footer class="footer">
     <p>&copy; 2026 Mohamed Gadelhak</p>
     <!-- Footer Section -->
@@ -100,51 +63,13 @@
     <a href="mailto:mohammedgadelhak@gmail.com">E-mail</a>
   </p>
   <div class="social-icons">
-    <a href="https://youtube.com/@mohammedgadelhak6963?si=zqal4GkdyZgmeCka" target="_blank">
+    <a href="https://youtube.com/@mohammedgadelhak6963?si=zqal4GkdyZgmeCka" target="_blank" rel="noopener noreferrer">
       <img src="YT_logo.png" alt="YouTube" class="icon">
     </a>
-    <a href="https://www.linkedin.com/in/mg12004/" target="_blank">
+    <a href="https://www.linkedin.com/in/mg12004/" target="_blank" rel="noopener noreferrer">
       <img src="LN_logo.png" alt="LinkedIn" class="icon">
     </a>
   </div>
 </footer>
-
-<style>
-/* Footer styling */
-.footer {
-  background-color: #111; /* dark footer */
-  color: #fff;
-  text-align: center;
-  padding: 20px;
-}
-
-.footer a {
-  color: #fff;
-  text-decoration: none;
-  margin: 0 8px;
-}
-
-.footer a:hover {
-  text-decoration: underline;
-}
-
-/* Social icon styling */
-.social-icons {
-  margin-top: 10px;
-}
-
-.social-icons .icon {
-  width: 24px;
-  height: 24px;
-  vertical-align: middle;
-  margin: 0 5px;
-  transition: transform 0.2s;
-}
-
-.social-icons .icon:hover {
-  transform: scale(1.2);
-}
-</style>
-
 </body>
 </html>
